@@ -1,10 +1,10 @@
-package com.example.employee_management;
+package com.example.taskmanager;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class EmployeeManagementApplicationTests {
+class TaskManagerApplicationTests {
 
 	@Test
 	void contextLoads() {

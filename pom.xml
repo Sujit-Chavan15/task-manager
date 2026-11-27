@@ -9,11 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>employee-management</artifactId>
+	<artifactId>task-manager</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<name>Task Manager</name>
+	<description>A simple task manager application</description>
+	<url>https://example.com/task-manager</url>
 	<licenses>
 		<license/>
 	</licenses>
