@@ -33,3 +33,15 @@ build/
 .vscode/
 
 target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration overrides
+application-local.properties
+application-dev.properties
+
+# Logs
+*.log
