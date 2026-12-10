@@ -3,3 +3,7 @@ target/
 .git/
 .vscode/
 *.log
+
+.env
+.env.*
+!.env.example
